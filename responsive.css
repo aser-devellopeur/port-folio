@@ -64,6 +64,7 @@
    }
    ul{
     border: none;
+    gap: 0;
    }
     .logo{
         display: none;
@@ -96,13 +97,6 @@
         font-weight: 400;
         font-style: normal;
         text-shadow: 10px 10px 30px var(--text);
-    }
-    ul{
-        width: 100%;
-        display: flex;
-        justify-content: space-evenly;
-        justify-content: center;
-        align-items: center;
     }
     #hero{
         height: 50vh;
